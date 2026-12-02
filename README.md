@@ -7,4 +7,5 @@ I like building things, explaining them, and figuring out why they broke.
 Off the clock: aspiring amateur comedian and keeper of two wild and crazy corgis. Moving to Montréal.
 
 - Website: [periodicx.net](https://periodicx.net)
+- LinkedIn: [linkedin.com/in/baker-gary](https://www.linkedin.com/in/baker-gary/)
 - Email: gbaker@periodicx.net
