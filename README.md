@@ -4,7 +4,7 @@ In November 1999 I started working in IT. Twenty-seven years later the whole fie
 
 I like building things, explaining them, and figuring out why they broke.
 
-Off the clock: aspiring amateur comedian and keeper of two wild and crazy corgis. Moving to Montréal.
+Off the clock: aspiring amateur comedian and keeper of two wild and crazy corgis.
 
 - Website: [periodicx.net](https://periodicx.net)
 - LinkedIn: [linkedin.com/in/baker-gary](https://www.linkedin.com/in/baker-gary/)
